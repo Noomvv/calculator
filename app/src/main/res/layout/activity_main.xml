@@ -106,7 +106,7 @@
                     android:layout_weight="1"
                     android:text="Clear result"
                     android:textSize="50dp"
-                    android:layout_margin="50dp"/>
+                    android:layout_margin="40dp"/>
             </LinearLayout>
 
         <TextView
